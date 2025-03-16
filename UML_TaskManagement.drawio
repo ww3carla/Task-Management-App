@@ -1,0 +1,195 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.16 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.16">
+  <diagram name="Page-1" id="-C-nXaZbXuuLjYfUtKIR">
+    <mxGraphModel dx="1405" dy="773" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-1" value="Employee" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="10" y="150" width="190" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-2" value="- idEmployee: int&lt;div&gt;- name : String&lt;/div&gt;&lt;div&gt;- tasks : List&amp;lt;Task&amp;gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-1" vertex="1">
+          <mxGeometry y="26" width="190" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-3" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="c_dxLpigyQFOpp_-bjpx-1" vertex="1">
+          <mxGeometry y="90" width="190" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-4" value="&lt;div&gt;+ Employee(idEmployee: int, name: String)&lt;/div&gt;+ getIdEmployee(): int&lt;div&gt;+ setIdEmployee(idEmployee: int)&lt;/div&gt;&lt;div&gt;+ getName(): String&lt;/div&gt;&lt;div&gt;+getTasks(): List&amp;lt;Task&amp;gt;&lt;/div&gt;&lt;div&gt;+setTasks(tasks: List&amp;lt;Tasks&amp;gt;)&lt;/div&gt;&lt;div&gt;+addTask(Task: Task)&lt;/div&gt;&lt;div&gt;+hashCode(): int&lt;/div&gt;&lt;div&gt;+equals(obj: Object): boolean&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-1" vertex="1">
+          <mxGeometry y="98" width="190" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-5" value="Task" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="280" y="170" width="210" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-6" value="- idTask:&amp;nbsp; int&lt;div&gt;- statusTask: String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-5" vertex="1">
+          <mxGeometry y="26" width="210" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-7" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="c_dxLpigyQFOpp_-bjpx-5" vertex="1">
+          <mxGeometry y="70" width="210" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-8" value="# Task(idTask: int, statusTask: String)&lt;div&gt;+ getIdTask(): int&lt;/div&gt;&lt;div&gt;+ setIdTask(idTask: int)&lt;/div&gt;&lt;div&gt;+ getStatusTask(): String&lt;/div&gt;&lt;div&gt;+ setStatusTask(statusTask: String)&lt;/div&gt;&lt;div&gt;# estimateDuration(): int&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-5" vertex="1">
+          <mxGeometry y="78" width="210" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-10" value="&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;div&gt;&amp;lt;&amp;lt;sealed permits ComplexTask, SimpleTask&amp;gt;&amp;gt;&lt;/div&gt;" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" parent="1" vertex="1">
+          <mxGeometry x="345" y="140" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-15" value="SimpleTask" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="570" y="290" width="230" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-16" value="-&amp;nbsp; endHour: int&lt;div&gt;- startHour: int&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-15" vertex="1">
+          <mxGeometry y="26" width="230" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-17" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="c_dxLpigyQFOpp_-bjpx-15" vertex="1">
+          <mxGeometry y="70" width="230" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-18" value="&lt;div&gt;+ SimpleTask(idTask: int, statusTask: String, endHour: int, startHour: int)&lt;/div&gt;+ getEndHour(): int&lt;div&gt;+ setEndHour(endHour: int)&lt;/div&gt;&lt;div&gt;+ getStartHour(): int&lt;/div&gt;&lt;div&gt;+ setStartHour(startHour: int)&lt;/div&gt;&lt;div&gt;+estimateDuration(): int&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-15" vertex="1">
+          <mxGeometry y="78" width="230" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-19" value="&amp;lt;&amp;lt;final&amp;gt;&amp;gt;" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" parent="1" vertex="1">
+          <mxGeometry x="620" y="271" width="80" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-21" value="ComplexTask" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="580" y="140" width="160" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-22" value="- other: List&amp;lt;Task&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-21" vertex="1">
+          <mxGeometry y="26" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-23" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="c_dxLpigyQFOpp_-bjpx-21" vertex="1">
+          <mxGeometry y="52" width="160" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-24" value="&lt;div&gt;+ ComplexTask(idTask: int, status: String)&lt;/div&gt;+ addSubTask(t: Task): void&lt;div&gt;+ estimateDuration(): int&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-21" vertex="1">
+          <mxGeometry y="60" width="160" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-27" value="TaskManagement" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="65" y="520" width="280" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-28" value="- map: Map&amp;lt;Integer, List&amp;lt;Task&amp;gt;&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-27" vertex="1">
+          <mxGeometry y="26" width="280" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-29" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="c_dxLpigyQFOpp_-bjpx-27" vertex="1">
+          <mxGeometry y="52" width="280" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-30" value="+ assignTaskToEmployee(idEmployee:int, task: Task): void&lt;br&gt;+ calculateEmployeeWorkDuration(idEmployee: int): int&amp;nbsp;&lt;div&gt;+ modifyTaskStatus(idEmployee: int, idTask: int): void&lt;/div&gt;&lt;div&gt;+getEmployeeID(): Set&amp;lt;Integer&amp;gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-27" vertex="1">
+          <mxGeometry y="60" width="280" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-35" value="&lt;b&gt;Utility&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="535" y="500" width="230" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-36" value="+ FilterSortEmployees(taskManagement: TaskManagement, employees: Map&amp;lt;Integer&amp;gt;, Employee&amp;gt;): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-35" vertex="1">
+          <mxGeometry y="26" width="230" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-37" value="&lt;div&gt;+ getTaskStatistics(taskManagement: TaskManagement): Map&amp;lt;Integer, Map&amp;lt;String&amp;gt;, Integer&amp;gt;&amp;gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-35" vertex="1">
+          <mxGeometry y="80" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-40" value="&lt;b&gt;Persistence&lt;/b&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="60" y="1100" width="250" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-41" value="+ saveTasks(tasks: List&amp;lt;Task&amp;gt;, fileName: String): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-40" vertex="1">
+          <mxGeometry y="26" width="250" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-42" value="+ loadTasks(fileName: String): List&amp;lt;Task&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-40" vertex="1">
+          <mxGeometry y="60" width="250" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-43" value="+ saveEmployees(employees: List&amp;lt;Employee&amp;gt;, fileName:String): void&lt;div&gt;&lt;div&gt;+loadEmployees(filename: String): List&amp;lt;Employee&amp;gt;&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-40" vertex="1">
+          <mxGeometry y="80" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-44" value="Controller" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="710" width="350" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-45" value="- view: View&lt;div&gt;- emp: List&amp;lt;Employee&amp;gt;&lt;/div&gt;&lt;div&gt;- tasks: List&amp;lt;Task&amp;gt;&lt;/div&gt;&lt;div&gt;- taskManagement: TaskManagement&lt;/div&gt;&lt;div&gt;- employees: Map&amp;lt;Integer, Employee&amp;gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-44" vertex="1">
+          <mxGeometry y="26" width="350" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-46" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="c_dxLpigyQFOpp_-bjpx-44" vertex="1">
+          <mxGeometry y="110" width="350" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-47" value="&lt;div&gt;+ Controller(view: View, taskManagement: TaskManagement, employees: Map&amp;lt;Integer, Employee&amp;gt;, tasks: List&amp;lt;Task&amp;gt;, emp: List&amp;lt;Employee&amp;gt;): void&lt;/div&gt;+ actionPerformed(e: ActionEvent): void&lt;div&gt;- addEmployee(): void&lt;/div&gt;&lt;div&gt;- addTask(): void&lt;/div&gt;&lt;div&gt;- assignTaskToEmployee(): void&lt;/div&gt;&lt;div&gt;+modifyTaskStatus(): void&lt;/div&gt;&lt;div&gt;- savedData(): void&lt;/div&gt;&lt;div&gt;- loadSavedData(): void&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-44" vertex="1">
+          <mxGeometry y="118" width="350" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-48" value="View" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="470" y="660" width="320" height="730" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-49" value="&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- controller: Controller&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- employeeIdTextField: JTextField&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- employeeNameTextField: JTextField&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- taskIdTextField: JTextField&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- taskStatusTextFiels: JTextField&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- startHourTextField: JtextField&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- endHourTextField: JTextField&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- taskTypeComboBox: JComboBox&amp;lt;String&amp;gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- taskSelectionComboBox: JComboBox&amp;lt;String&amp;gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- employeeSelectionComboBox: JComboBox&amp;lt;String&amp;gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- employeeTable: JTable&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- taskTable: JTable&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- dataTable: JTable&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- tableModel: DefaultTableModel&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- employeeTableModel: DefaultTableModel&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- taskTableModel: DefaultTableModel&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;- addEmployeeButton: JButton&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;-addTaskButton: JButton&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;-resetButton: JButton&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;-modifyTaskStatusButton: JButton&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;-assignTaskButton: JButton&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-48" vertex="1">
+          <mxGeometry y="26" width="320" height="314" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-50" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="c_dxLpigyQFOpp_-bjpx-48" vertex="1">
+          <mxGeometry y="340" width="320" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-51" value="&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ View()&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ setController(controller: Controller): void&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;+ updateEmployeeTable(emp: Lsit&amp;lt;Employee&amp;gt;): void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;+ updateEmployeeTable1(emp: Lsit&amp;lt;Employee&amp;gt;): void&lt;/span&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;+ updateTaskTable(task: List&amp;lt;Task&amp;gt;): void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;+ updateTaskSelection(tasks: List&amp;lt;Task&amp;gt;): void&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;+ updateTaskAssignmentTable(emp: List&amp;lt;Task&amp;gt;): void&lt;br&gt;&lt;/span&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ updateEmployeeSelection(emp: List&amp;lt;Employee&amp;gt;): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ resetFields(): void&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getTableModel(): DefaultTableModel&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getEmployeeIdTextField(): JTextField&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;+ getEmployeeNameTextField(): JTextField&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getTaskIdTextField(): JTextField&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getTaskStatusTextField(): JTextField&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getStartHourTextField(): JTextField&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getEndHourTextField(): JTextField&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getModifyTaskIdTextField(): JTextField&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getModifyTaskStatusTextField(): JTextField&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getEmployeeSelectionComboBox(): JComboBox&amp;lt;String&amp;gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getTaskSelectionCombobox(): JComboBox&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getAssignTaskButton(): JButton&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getResetButton(): JButton&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getAddEmployeeButton(): JButton&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getAddTaskButon(): JButton&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;+ getModifyTaskStatusButton(): JButton&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="c_dxLpigyQFOpp_-bjpx-48" vertex="1">
+          <mxGeometry y="348" width="320" height="382" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-72" value="" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;entryX=0.373;entryY=0.005;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="c_dxLpigyQFOpp_-bjpx-4" target="c_dxLpigyQFOpp_-bjpx-27" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="60" y="450" as="sourcePoint" />
+            <mxPoint x="220" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-73" value="" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;exitX=0.073;exitY=1.026;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="c_dxLpigyQFOpp_-bjpx-8" target="c_dxLpigyQFOpp_-bjpx-27" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="128" y="388" as="sourcePoint" />
+            <mxPoint x="180" y="490" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="240" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-74" value="" style="endArrow=diamondThin;endFill=0;endSize=24;html=1;rounded=0;exitX=1.016;exitY=0.224;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="c_dxLpigyQFOpp_-bjpx-8" target="c_dxLpigyQFOpp_-bjpx-22" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="305" y="363" as="sourcePoint" />
+            <mxPoint x="190" y="520" as="targetPoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-75" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.999;exitY=0.241;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.014;entryY=0.358;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="c_dxLpigyQFOpp_-bjpx-45" target="c_dxLpigyQFOpp_-bjpx-49" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="270" y="770" as="sourcePoint" />
+            <mxPoint x="430" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-76" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.523;exitY=1.04;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.337;entryY=0.012;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="c_dxLpigyQFOpp_-bjpx-47" target="c_dxLpigyQFOpp_-bjpx-40" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="140" y="1050" as="sourcePoint" />
+            <mxPoint x="164" y="1080" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-77" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.09;exitY=0.009;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.152;entryY=1.029;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="c_dxLpigyQFOpp_-bjpx-44" target="c_dxLpigyQFOpp_-bjpx-4" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="270" y="770" as="sourcePoint" />
+            <mxPoint x="430" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-79" value="" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="c_dxLpigyQFOpp_-bjpx-18" target="c_dxLpigyQFOpp_-bjpx-8" edge="1">
+          <mxGeometry x="0.5741" y="123" width="160" relative="1" as="geometry">
+            <mxPoint x="270" y="630" as="sourcePoint" />
+            <mxPoint x="430" y="630" as="targetPoint" />
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-26" value="&amp;lt;&amp;lt;final&amp;gt;&amp;gt;" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" parent="1" vertex="1">
+          <mxGeometry x="580" y="114" width="160" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c_dxLpigyQFOpp_-bjpx-80" value="" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="c_dxLpigyQFOpp_-bjpx-21" target="c_dxLpigyQFOpp_-bjpx-6" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="270" y="630" as="sourcePoint" />
+            <mxPoint x="430" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OxltHHYiz75YKX-8cOr2-1" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.077;exitY=-0.002;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="c_dxLpigyQFOpp_-bjpx-48" target="c_dxLpigyQFOpp_-bjpx-4" edge="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="310" y="879" as="sourcePoint" />
+            <mxPoint x="390" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HcRTottf0UCFig5tO_UD-1" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=1.006;exitY=0.182;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="c_dxLpigyQFOpp_-bjpx-30" target="c_dxLpigyQFOpp_-bjpx-36">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="360" y="590" as="sourcePoint" />
+            <mxPoint x="520" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HcRTottf0UCFig5tO_UD-2" value="Use" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;exitX=0.944;exitY=-0.004;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.003;entryY=0.068;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="c_dxLpigyQFOpp_-bjpx-44" target="c_dxLpigyQFOpp_-bjpx-37">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="360" y="590" as="sourcePoint" />
+            <mxPoint x="520" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
